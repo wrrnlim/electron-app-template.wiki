@@ -3,7 +3,7 @@ Welcome to the electron-app-template wiki! Here, I will detail what I did to cre
 - [npm basics](#npm-basics)
 - [Electron app setup](#electron-app-setup)
 - [Building the app](#building-the-app)
-- [GitHub Releases](#github-releases
+- [GitHub Releases](#github-releases)
 
 # npm basics
 
