@@ -5,10 +5,12 @@ Welcome to the electron-app-template wiki! Here, I will detail what I did to cre
 - [Building the app](#building-the-app)
 - [GitHub Releases](#github-releases)
 
-# npm basics
+*Note: I am in no way an Electron expert. Outlined are the steps that have worked for me. Please let me know if there are better ways to achieve any of the steps below!*
 
-# Electron app setup
+## npm basics
 
-# Building the app
+## Electron app setup
 
-# Github Releases
+## Building the app
+
+## Github Releases
