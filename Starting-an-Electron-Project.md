@@ -9,6 +9,8 @@ Alternatively, the official [Electron Quick Start Guide](https://www.electronjs.
 
 *Note: I am in no way an Electron expert. Outlined are the steps that have worked for me on Windows. Please let me know if there are better ways to achieve any of the steps below!*
 
+Terminal commands used are bash commands. I used [git bash](https://git-scm.com/) on Windows.
+
 ## npm basics
 
 I have used `npm` for this project.
